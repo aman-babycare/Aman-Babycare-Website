@@ -129,7 +129,7 @@
   },
   {
     "slug": "pick-up-drop-off",
-    "enabled": false,
+    "enabled": true,
     "name": {
       "ar": "التوصيل والاستقبال",
       "en": "Pick-up & Drop-off"
