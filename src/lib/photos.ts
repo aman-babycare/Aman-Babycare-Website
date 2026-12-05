@@ -12,12 +12,12 @@ const byName = new Map(Object.entries(files).map(([path, mod]) => [path.split('/
 const meta: Record<string, { file: string; alt: L; focus?: string }> = {
   hero: {
     file: 'caregiver-reading-with-girl-riyadh-home',
-    alt: { ar: 'مقدّمة رعاية بالحجاب تقرأ قصة مصوّرة مع طفلة مبتسمة في بيت عائلة بالرياض', en: 'A caregiver in a hijab reading a picture book with a smiling little girl in a Riyadh family home' },
+    alt: { ar: 'مقدّمة رعاية بزيّ أمان الأخضر تقرأ قصة مصوّرة مع طفلة مبتسمة في بيت عائلة بالرياض', en: 'A caregiver in the green Aman uniform reading a picture book with a smiling little girl in a Riyadh family home' },
     focus: '42% 50%',
   },
   'newborn-care': {
     file: 'newborn-mother-care-riyadh-home',
-    alt: { ar: 'رعاية المواليد في المنزل: مقدّمة رعاية بالحجاب تحمل مولوداً نائماً بجانب أمه المرتاحة', en: 'Newborn care at home: a caregiver in a hijab holding a sleeping newborn beside the resting mother' },
+    alt: { ar: 'رعاية المواليد في المنزل: مقدّمة رعاية بزيّ أمان الأخضر تحمل مولوداً نائماً بجانب أمه المرتاحة', en: 'Newborn care at home: a caregiver in the green Aman uniform holding a sleeping newborn beside the resting mother' },
     // Near-square photo in wide frames: keep both faces and the baby in view.
     focus: '50% 45%',
   },
@@ -33,7 +33,7 @@ const meta: Record<string, { file: string; alt: L; focus?: string }> = {
   },
   'home-cleaning': {
     file: 'home-cleaning-deep-clean-fridge-riyadh-kitchen',
-    alt: { ar: 'تنظيف المنزل: مقدّمة رعاية بالحجاب والقفازات تنظف رفوف الثلاجة من الداخل في مطبخ مشرق', en: 'Home cleaning: a caregiver in a hijab and gloves deep-cleaning the shelves inside a fridge in a bright kitchen' },
+    alt: { ar: 'تنظيف المنزل: مقدّمة رعاية بزيّ أمان الأخضر والقفازات تنظف رفوف الثلاجة من الداخل في مطبخ مشرق', en: 'Home cleaning: a caregiver in the green Aman uniform and gloves deep-cleaning the shelves inside a fridge in a bright kitchen' },
     focus: '45% 45%',
   },
   'elderly-companionship': {
@@ -48,39 +48,40 @@ const meta: Record<string, { file: string; alt: L; focus?: string }> = {
   },
   'night-nanny': {
     file: 'night-nanny-riyadh-nursery',
-    alt: { ar: 'مربية ليلية بالحجاب تهدهد مولوداً نائماً في قماطه على كرسي هزاز بجانب سريره في غرفة نوم دافئة الإضاءة', en: 'A night nanny in a hijab rocking a sleeping, swaddled newborn in a nursery chair beside the crib, by warm lamplight' },
-    // The nanny and baby sit right of centre; the crib fills the left.
-    focus: '62% 50%',
+    alt: { ar: 'مربية ليلية بزيّ أمان الأخضر تطمئن على رضيع نائم في سريره ليلاً على ضوء المصباح، وأضواء الرياض من النافذة', en: 'A night nanny in the green Aman uniform settling a sleeping baby in the bassinet by lamplight, the Riyadh skyline at night in the window' },
+    // Portrait photo: the nanny's face sits in the top third, the baby in the bottom third.
+    focus: '50% 55%',
   },
   'live-in-nanny': {
     file: 'live-in-nanny-school-morning-riyadh',
-    alt: { ar: 'مربية مقيمة بالحجاب تجهّز طفلاً بحقيبته المدرسية بينما تتناول أخته الفطور في مطبخ مشمس بالرياض', en: 'A live-in nanny in a hijab getting a boy ready for school with his backpack while his sister eats breakfast in a sunny Riyadh kitchen' },
-    // The girl, the nanny and the boy fill the right two-thirds; the counter fills the left.
-    focus: '66% 50%',
+    alt: { ar: 'مربية مقيمة بزيّ أمان الأخضر تساعد تلميذة في تجهيز حقيبتها المدرسية عند باب البيت في صباح مشمس بالرياض', en: 'A live-in nanny in the green Aman uniform helping a schoolgirl pack her backpack by the front door on a sunny Riyadh morning' },
+    // Portrait photo: both faces sit in the top third, the backpack below.
+    focus: '50% 30%',
   },
   'personal-care': {
-    file: 'personal-care-caregiver-elderly-woman-bedroom-riyadh',
-    alt: { ar: 'مقدّمة رعاية بالحجاب تساعد سيدة مسنّة على ارتداء سترتها وهما تتبادلان الابتسام على طرف السرير في غرفة نوم مشرقة', en: 'A caregiver in a hijab helping an elderly woman into her cardigan as they smile at each other on the edge of the bed in a bright bedroom' },
-    focus: '52% 45%',
+    file: 'personal-care-cardigan-elderly-woman-riyadh-home',
+    alt: { ar: 'مقدّمة رعاية بزيّ أمان الأخضر تساعد سيدة مسنّة على ارتداء سترتها وهما تتبادلان الابتسام في مجلس مشرق', en: 'A caregiver in the green Aman uniform helping an elderly woman into her cardigan as they smile at each other in a bright sitting room' },
+    // Portrait photo: both faces sit in the top third.
+    focus: '50% 30%',
   },
   'medication-support': {
-    file: 'medication-support-elderly-couple-riyadh-living-room',
-    alt: { ar: 'مقدّمة رعاية بالحجاب تناول سيدة مسنّة كوب ماء ودواءها من علبة الأدوية الأسبوعية، وزوجها يبتسم بجانبهما في مجلس مشرق', en: 'A caregiver in a hijab handing an elderly woman a glass of water and her medicine from a weekly pill organiser, her husband smiling nearby in a bright living room' },
-    focus: '48% 45%',
+    file: 'medication-support-pill-chart-riyadh-home',
+    alt: { ar: 'مقدّمة رعاية بزيّ أمان الأخضر تراجع جدول الأدوية مع سيدة مسنّة، وأمامهما علبة الأدوية الأسبوعية وكوب ماء، وأفق الرياض من النافذة', en: 'A caregiver in the green Aman uniform going through a medication chart with an elderly woman, a weekly pill organiser and a glass of water on the table, the Riyadh skyline in the window' },
+    focus: '45% 45%',
   },
   'health-monitoring': {
     file: 'health-monitoring-blood-pressure-check-riyadh-home',
-    alt: { ar: 'مقدّمة رعاية بالحجاب تقيس ضغط سيدة مسنّة بجهاز منزلي على طاولة الطعام، وبجانبهما جهاز السكر ودفتر القراءات', en: 'A caregiver in a hijab checking an elderly woman’s blood pressure with a home monitor at the dining table, a glucose meter and a notebook of readings beside them' },
+    alt: { ar: 'مقدّمة رعاية بزيّ أمان الأخضر تقيس ضغط سيدة مسنّة بجهاز منزلي على طاولة الطعام، وبجانبهما جهاز السكر ودفتر القراءات', en: 'A caregiver in the green Aman uniform checking an elderly woman’s blood pressure with a home monitor at the dining table, a glucose meter and a notebook of readings beside them' },
     focus: '55% 50%',
   },
   'meal-preparation': {
     file: 'meal-preparation-kabsa-riyadh-kitchen',
-    alt: { ar: 'مقدّمة رعاية بالحجاب والمريلة تطبخ الكبسة في مطبخ مشرق، وأمامها سلطة طازجة وعلب وجبات الأسبوع', en: 'A caregiver in a hijab and apron cooking kabsa in a bright kitchen, with fresh salad and the week’s meal-prep boxes in front of her' },
+    alt: { ar: 'مقدّمة رعاية بزيّ أمان الأخضر والمريلة تطبخ الكبسة في مطبخ مشرق، وأمامها سلطة طازجة وعلب وجبات الأسبوع', en: 'A caregiver in the green Aman uniform and an apron cooking kabsa in a bright kitchen, with fresh salad and the week’s meal-prep boxes in front of her' },
     focus: '60% 45%',
   },
   'household-support': {
     file: 'household-support-ironing-laundry-riyadh-villa',
-    alt: { ar: 'مقدّمة رعاية بالحجاب تكوي الملابس في غرفة غسيل مرتبة، وخلفها ثياب مكوية معلّقة وسلة مناشف مطوية', en: 'A caregiver in a hijab ironing in a tidy laundry room, with pressed thobes on a rail behind her and a basket of folded towels' },
+    alt: { ar: 'مقدّمة رعاية بزيّ أمان الأخضر تكوي الملابس في غرفة غسيل مرتبة، وخلفها ثياب مكوية معلّقة وسلة مناشف مطوية', en: 'A caregiver in the green Aman uniform ironing in a tidy laundry room, with pressed thobes on a rail behind her and a basket of folded towels' },
     focus: '60% 45%',
   },
   'pick-up-drop-off': {
@@ -90,7 +91,7 @@ const meta: Record<string, { file: string; alt: L; focus?: string }> = {
   },
   errands: {
     file: 'errands-groceries-riyadh-villa',
-    alt: { ar: 'مقاضي البيت: مقدّمة رعاية تحمل كيسين من المشتريات إلى مدخل فيلا في الرياض', en: 'Errands and groceries: a caregiver carrying two shopping bags into a Riyadh villa entrance' },
+    alt: { ar: 'مقاضي البيت: مقدّمة رعاية بزيّ أمان الأخضر تسلّم الأم كيس المشتريات الطازجة عند مدخل بيت في الرياض', en: 'Errands and groceries: a caregiver in the green Aman uniform handing a bag of fresh groceries to the mother at the door of a Riyadh home' },
     focus: '50% 30%',
   },
   trust: {

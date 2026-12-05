@@ -26,18 +26,18 @@ Each photo slot maps to a descriptively named file here (the name carries into t
 | 20 | `newborn-care` | `newborn-mother-care-riyadh-home.jpg` | Newborn care card + page; the 40-day package page |
 | 21 | `night-nanny` | `night-nanny-riyadh-nursery.jpg` | Night Nanny card + page |
 | 22 | `live-in-nanny` | `live-in-nanny-school-morning-riyadh.jpg` | Live-in Nanny card + page |
-| 23 | `personal-care` | `personal-care-caregiver-elderly-woman-bedroom-riyadh.jpg` | Personal Care card + page |
-| 24 | `medication-support` | `medication-support-elderly-couple-riyadh-living-room.jpg` | Medication Support card + page |
+| 23 | `personal-care` | `personal-care-cardigan-elderly-woman-riyadh-home.jpg` | Personal Care card + page |
+| 24 | `medication-support` | `medication-support-pill-chart-riyadh-home.jpg` | Medication Support card + page |
 | 25 | `health-monitoring` | `health-monitoring-blood-pressure-check-riyadh-home.jpg` | Health Monitoring card + page |
 | 26 | `meal-preparation` | `meal-preparation-kabsa-riyadh-kitchen.jpg` | Meal Preparation card + page |
 | 27 | `household-support` | `household-support-ironing-laundry-riyadh-villa.jpg` | Daily Household Support card + page |
 | 28 | `home-cleaning` | `home-cleaning-deep-clean-fridge-riyadh-kitchen.jpg` | Home cleaning card + page |
 
-The client delivers numbered files in `brand_assets/Website photos/` (`1.png` … `28.jpg`, numbers as above; 23–28 replaced in Nov 2026 by full-size 2528 × 1696 downloads, as the first copies were small previews); they are converted and saved here under the file name above.
+The client delivers numbered files in `brand_assets/Website photos/` (`1.png` … `28.jpg`, numbers as above; 23–28 replaced in Nov 2026 by full-size 2528 × 1696 downloads, as the first copies were small previews); they are converted and saved here under the file name above. In Dec 2026 the client replaced 1, 2, 4, 5, 7, 10, 20–28 with new versions showing the caregiver in the green Aman uniform (WhatsApp copies, saved as `<n>.jpeg`); 10 is used by both `packages-hero` and `mother-care`. A photo uploaded from the admin panel (`services/`) still takes the place of the slot photo: Medication Support has one.
 
 Rules: see `docs/build/imagery.md` (modest, Gulf home settings, bright and warm).
 
 ## Credits
 | Files | Source | Author | Licence |
 | --- | --- | --- | --- |
-| All files above | AI-generated (Google Gemini, "Nano Banana"), supplied by the client, Oct–Nov 2026 | Client | Client-owned; illustrative, not real staff or clients |
+| All files above | AI-generated (Google Gemini, "Nano Banana"), supplied by the client, Oct–Dec 2026 | Client | Client-owned; illustrative, not real staff or clients |
